@@ -1,0 +1,285 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter</value>
+  </resheader>
+  <data name="Block_0_1_Page_DescriptiveidentificationofsampleFSU">
+    <value>वैश्विक संग्रहालय के उपकरणों की विशेष पहचान</value>
+  </data>
+  <data name="Block_0_1_Page_StateUT">
+    <value>राजस्थान / उपमुख्यांत्र</value>
+  </data>
+  <data name="Block_0_1_Page_District">
+    <value>राजस्थान</value>
+  </data>
+  <data name="Block_0_1_Page_SubDistrictTehsill">
+    <value>उप-राजस्व/तहसील</value>
+  </data>
+  <data name="Block_0_1_Page_VillageNameTown">
+    <value>स्थान का नाम / ग्राम</value>
+  </data>
+  <data name="Block_0_1_Page_InvestigatorUnitNo">
+    <value>इन्वेस्टिगेटर यूनिट नं</value>
+  </data>
+  <data name="Block_0_1_Page_BlockNo">
+    <value>कॉन्ट्रोल नं.</value>
+  </data>
+  <data name="Block_0_1_Page_IdentificationofsampleFSU">
+    <value>वैश्विक संगठन के लिए उपकरण का पहचान करें.</value>
+  </data>
+  <data name="Block_0_1_Page_SerialnumberofsampleFSU">
+    <value>वैमानिक के लिए सीरीज़ नंबर: FSU</value>
+  </data>
+  <data name="Block_0_1_Page_RoundNumber">
+    <value>वॉल्यूम</value>
+  </data>
+  <data name="Block_0_1_Page_ScheduleNumber">
+    <value>स्केडुल नंबर</value>
+  </data>
+  <data name="Block_0_1_Page_Sample">
+    <value>वैमान उड़ान की संख्या: 0</value>
+  </data>
+  <data name="Block_0_1_Page_Sector">
+    <value>सेक्टर</value>
+  </data>
+  <data name="Block_0_1_Page_NSSRegionCode">
+    <value>निर्देशन कोड</value>
+  </data>
+  <data name="Block_0_1_Page_DistrictCode">
+    <value>राजस्थान कोड</value>
+  </data>
+  <data name="Block_0_1_Page_StratumNumber">
+    <value>स्ट्राम नंबर</value>
+  </data>
+  <data name="Block_0_1_Page_SubstratumNumber">
+    <value>सब-स्तर नंबर</value>
+  </data>
+  <data name="Block_0_1_Page_SubroundNumber">
+    <value>उप-राउंड नंबर</value>
+  </data>
+  <data name="Block_0_1_Page_FODsubregionCode">
+    <value>FOD उप-राजस्थान कोड</value>
+  </data>
+  <data name="Block_0_1_Page_FrameCode">
+    <value>कोड फ्रेम</value>
+  </data>
+  <data name="Block_0_1_Page_PopulationofvillageornumberofhouseholdsofUFSBlock">
+    <value>स्थान की जनसंख्या या UFS ब्लॉक के परिवारों की संख्या.</value>
+  </data>
+  <data name="Block_0_1_Page_Approxpresentpopulation">
+    <value>अनुमानित वर्तमान जनसंख्या</value>
+  </data>
+  <data name="Block_0_1_Page_SurveyCode">
+    <value>सर्वेता कोड</value>
+  </data>
+  <data name="Block_0_1_Page_Select">
+    <value>"सुचारू करें"</value>
+  </data>
+  <data name="Block_0_1_Page_Remarks">
+    <value>कृपया विचार करें।</value>
+  </data>
+  <data name="Common_Back">
+    <value>बैक</value>
+  </data>
+  <data name="Common_Save">
+    <value>हैरी</value>
+  </data>
+  <data name="Common_Next">
+    <value>दूसरा</value>
+  </data>
+  <data name="Block_11_Page_Block11">
+    <value>[ब्लॉक 11]</value>
+  </data>
+  <data name="Block_11_Page_Validate">
+    <value>"कैसे चेक करना है?"</value>
+  </data>
+  <data name="Block_11_Page_1a">
+    <value>"1a" in Hindi is "एक बार".</value>
+  </data>
+  <data name="Block_11_Page_1b">
+    <value>"1b" in Hindi is "एक्सेल" (Ekcel).</value>
+  </data>
+  <data name="Common_Yes">
+    <value>हां</value>
+  </data>
+  <data name="Common_No">
+    <value>ना</value>
+  </data>
+  <data name="Block_11_Page_5i">
+    <value>5.ii</value>
+  </data>
+  <data name="Block_11_Page_5ii">
+    <value>5.ii</value>
+  </data>
+  <data name="Block_11_Page_SubmittoSSO">
+    <value>SSO पर सुनिश्चित करें</value>
+  </data>
+  <data name="Block_11_Page_ReferBacktoJSO">
+    <value>JSO पर वापस संदर्भ करें</value>
+  </data>
+  <data name="Block_11_Page_Exit">
+    <value>"बाहर जा सकते हैं?"</value>
+  </data>
+  <data name="Block_2_1_Page_Block21">
+    <value>[ब्लॉक 2.1]</value>
+  </data>
+  <data name="Block_2_1_Page_Add">
+    <value>डॉट डिस्ट्रीब्युशन</value>
+  </data>
+  <data name="Block_2_1_Page_Slno">
+    <value>सूचकांक</value>
+  </data>
+  <data name="Block_2_1_Page_NameofHamlet">
+    <value>हमलेट का नाम</value>
+  </data>
+  <data name="Block_2_1_Page_ofpopulation">
+    <value>हिंदी में टेक्स्ट को संक्षिप्त और प्राकृतिक ढंग से अनुवाद करें।
+
+टेक्स्ट: 
+हिंदी में एक जनसंख्या का प्रतिशत</value>
+  </data>
+  <data name="Block_2_1_Page_Action">
+    <value>कार्य</value>
+  </data>
+  <data name="Block_2_1_Page_TotalPopulation">
+    <value>कुल जनसंख्या:</value>
+  </data>
+  <data name="Block_2_1_Page_Test">
+    <value>परीक्षा</value>
+  </data>
+  <data name="Block_2_2_Rural_Page_Block22">
+    <value>"ब्लॉक 2.2"</value>
+  </data>
+  <data name="Block_2_2_Rural_Page_selected">
+    <value>"सुचिपत्र"</value>
+  </data>
+  <data name="Block_2_2_Rural_Page_SerialnumberofSU">
+    <value>SU का सीरीज़ नंबर है?</value>
+  </data>
+  <data name="Block_2_2_Rural_Page_ofpopulationintheSU">
+    <value>"सीएन वाले जनसंख्या का प्रतिशत"</value>
+  </data>
+  <data name="Block_2_2_Rural_Page_selectedSU">
+    <value>"सु चुना है"</value>
+  </data>
+  <data name="Block_2_2_Rural_Page_DoSelection">
+    <value>"चुनें चयन"</value>
+  </data>
+  <data name="Block_3_Page_OpenCamera">
+    <value>कैमरा खोलें</value>
+  </data>
+  <data name="Block_3_Page_Choosefromgallery">
+    <value>गैलरी से चुनें</value>
+  </data>
+  <data name="Block_5_Page_Block5">
+    <value>[ब्लॉक 5]</value>
+  </data>
+  <data name="Block_5_Page_SerialNumber">
+    <value>सीरीज़ नंबर</value>
+  </data>
+  <data name="Block_7_Page_Block7">
+    <value>[ब्लॉक 7]</value>
+  </data>
+  <data name="Block_7_Page_SrlNo">
+    <value>सीएलएन</value>
+  </data>
+  <data name="Block_7_Page_HouseNumber">
+    <value>मार्ग संख्या</value>
+  </data>
+  <data name="Block_7_Page_HouseholdSerialNumber">
+    <value>गर्भवती सीरीज नंबर</value>
+  </data>
+  <data name="Block_7_Page_Nameoftheheadofthehousehold">
+    <value>गर्दनियार का नाम</value>
+  </data>
+  <data name="Block_7_Page_HouseholdSize">
+    <value>गर्दन आकार</value>
+  </data>
+  <data name="Block_7_Page_Highesteducationlevelattainedamongthehouseholdmembers">
+    <value>मेडिकल एजुकेशन में सबसे उच्च प्राप्त किया गया अधिवंश.</value>
+  </data>
+  <data name="Block_7_Page_HouseholdType">
+    <value>मेजबानी विषय</value>
+  </data>
+  <data name="Block_7_Page_SSSnumberforScheduleHIS2026">
+    <value>स्केडुल हाई एसएन २०२६ का सीएसएस नंबर</value>
+  </data>
+  <data name="Block_7_Page_SerialNumberofRow">
+    <value>र�ड का सीरियल नंबर</value>
+  </data>
+  <data name="Block_7_Page_Select">
+    <value>"सुचारू करें"</value>
+  </data>
+  <data name="Block_7_Page_Close">
+    <value>बंद करें</value>
+  </data>
+  <data name="Block_7_Page_lowerLimittotallistedpopulation">
+    <value>= निम्नतम सीमा और सुचीबद्ध जनसंख्या</value>
+  </data>
+  <data name="Block_7_Selection_Page_Isthehouseusedonlyfornonresidentialpurposes">
+    <value>में घर का प्रयोग एक्सामिनेड या अनुसंधान के लिए है?</value>
+  </data>
+  <data name="Block_7_Selection_Page_UpdateListing">
+    <value>अपडेट लिस्ट</value>
+  </data>
+  <data name="Block_7_Selection_Page_GenerateHouseholds">
+    <value>हाउसहोल्ड बनाएं</value>
+  </data>
+  <data name="Block_7_Selection_Page_Generate">
+    <value>सूचना उत्पन्न करें</value>
+  </data>
+  <data name="Common_Cancel">
+    <value>"बातची रद्द करे"</value>
+  </data>
+  <data name="Block_7_Selection_Page_Confirm">
+    <value>तारीफ करें</value>
+  </data>
+  <data name="Block_8_Page_Block8">
+    <value>[ब्लॉक 8]</value>
+  </data>
+  <data name="Block_8_Page_Schedule">
+    <value>स्केडुल</value>
+  </data>
+  <data name="Block_8_Page_Population">
+    <value>संख्या</value>
+  </data>
+  <data name="Block_8_Page_Numberofhouseholds">
+    <value>गर्भवती का संख्या</value>
+  </data>
+  <data name="Block_8_Page_Surveyed">
+    <value>विश्लेषण किया गया है।</value>
+  </data>
+  <data name="Block_8_Page_Casualty">
+    <value>प्रभाव</value>
+  </data>
+  <data name="Block_8_Page_col5col8">
+    <value>"कॉल कोलर एवं स्टाइलिंग"</value>
+  </data>
+  <data name="Block_8_Page_OriginallySelected">
+    <value>प्रारंभिक चुनीयता</value>
+  </data>
+  <data name="Block_8_Page_Substituted">
+    <value>"विमलता"</value>
+  </data>
+  <data name="Block_8_Page_Total">
+    <value>कुल</value>
+  </data>
+  <data name="Block_8_Page_col6col7">
+    <value>[रंग कोलैक्टिव एडिशन]</value>
+  </data>
+  <data name="Block_9_10_Page_Block9">
+    <value>[ब्लॉक 9]</value>
+  </data>
+  <data name="Block_9_10_Page_Block10">
+    <value>[ब्लॉक 10]</value>
+  </data>
+</root>

@@ -1,0 +1,282 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter</value>
+  </resheader>
+  <data name="Block_0_1_Page_DescriptiveidentificationofsampleFSU">
+    <value>Descriptive identification of sample FSU</value>
+  </data>
+  <data name="Block_0_1_Page_StateUT">
+    <value>State / UT</value>
+  </data>
+  <data name="Block_0_1_Page_District">
+    <value>District</value>
+  </data>
+  <data name="Block_0_1_Page_SubDistrictTehsill">
+    <value>Sub-District/Tehsill</value>
+  </data>
+  <data name="Block_0_1_Page_VillageNameTown">
+    <value>Village Name / Town</value>
+  </data>
+  <data name="Block_0_1_Page_InvestigatorUnitNo">
+    <value>Investigator Unit No</value>
+  </data>
+  <data name="Block_0_1_Page_BlockNo">
+    <value>Block No</value>
+  </data>
+  <data name="Block_0_1_Page_IdentificationofsampleFSU">
+    <value>Identification of sample FSU</value>
+  </data>
+  <data name="Block_0_1_Page_SerialnumberofsampleFSU">
+    <value>Serial number of sample FSU</value>
+  </data>
+  <data name="Block_0_1_Page_RoundNumber">
+    <value>Round Number</value>
+  </data>
+  <data name="Block_0_1_Page_ScheduleNumber">
+    <value>Schedule Number</value>
+  </data>
+  <data name="Block_0_1_Page_Sample">
+    <value>Sample</value>
+  </data>
+  <data name="Block_0_1_Page_Sector">
+    <value>Sector</value>
+  </data>
+  <data name="Block_0_1_Page_NSSRegionCode">
+    <value>NSS Region Code</value>
+  </data>
+  <data name="Block_0_1_Page_DistrictCode">
+    <value>District Code</value>
+  </data>
+  <data name="Block_0_1_Page_StratumNumber">
+    <value>Stratum Number</value>
+  </data>
+  <data name="Block_0_1_Page_SubstratumNumber">
+    <value>Sub-stratum Number</value>
+  </data>
+  <data name="Block_0_1_Page_SubroundNumber">
+    <value>Sub-round Number</value>
+  </data>
+  <data name="Block_0_1_Page_FODsubregionCode">
+    <value>FOD sub-region Code</value>
+  </data>
+  <data name="Block_0_1_Page_FrameCode">
+    <value>Frame Code</value>
+  </data>
+  <data name="Block_0_1_Page_PopulationofvillageornumberofhouseholdsofUFSBlock">
+    <value>Population of village or number of households of UFS Block</value>
+  </data>
+  <data name="Block_0_1_Page_Approxpresentpopulation">
+    <value>Approx. present population</value>
+  </data>
+  <data name="Block_0_1_Page_SurveyCode">
+    <value>Survey Code</value>
+  </data>
+  <data name="Block_0_1_Page_Select">
+    <value>Select</value>
+  </data>
+  <data name="Block_0_1_Page_Remarks">
+    <value>Remarks</value>
+  </data>
+  <data name="Common_Back">
+    <value>Back</value>
+  </data>
+  <data name="Common_Save">
+    <value>Save</value>
+  </data>
+  <data name="Common_Next">
+    <value>Next</value>
+  </data>
+  <data name="Block_11_Page_Block11">
+    <value>[Block 11]</value>
+  </data>
+  <data name="Block_11_Page_Validate">
+    <value>Validate</value>
+  </data>
+  <data name="Block_11_Page_1a">
+    <value>1a</value>
+  </data>
+  <data name="Block_11_Page_1b">
+    <value>1b</value>
+  </data>
+  <data name="Common_Yes">
+    <value>Yes</value>
+  </data>
+  <data name="Common_No">
+    <value>No</value>
+  </data>
+  <data name="Block_11_Page_5i">
+    <value>5.i</value>
+  </data>
+  <data name="Block_11_Page_5ii">
+    <value>5.ii</value>
+  </data>
+  <data name="Block_11_Page_SubmittoSSO">
+    <value>Submit to SSO</value>
+  </data>
+  <data name="Block_11_Page_ReferBacktoJSO">
+    <value>Refer Back to JSO</value>
+  </data>
+  <data name="Block_11_Page_Exit">
+    <value>Exit</value>
+  </data>
+  <data name="Block_2_1_Page_Block21">
+    <value>[Block 2.1]</value>
+  </data>
+  <data name="Block_2_1_Page_Add">
+    <value>Add</value>
+  </data>
+  <data name="Block_2_1_Page_Slno">
+    <value>Sl. no</value>
+  </data>
+  <data name="Block_2_1_Page_NameofHamlet">
+    <value>Name of Hamlet</value>
+  </data>
+  <data name="Block_2_1_Page_ofpopulation">
+    <value>% of population</value>
+  </data>
+  <data name="Block_2_1_Page_Action">
+    <value>Action</value>
+  </data>
+  <data name="Block_2_1_Page_TotalPopulation">
+    <value>Total Population:-</value>
+  </data>
+  <data name="Block_2_1_Page_Test">
+    <value>Test</value>
+  </data>
+  <data name="Block_2_2_Rural_Page_Block22">
+    <value>[Block 2.2]</value>
+  </data>
+  <data name="Block_2_2_Rural_Page_selected">
+    <value>selected</value>
+  </data>
+  <data name="Block_2_2_Rural_Page_SerialnumberofSU">
+    <value>Serial number of SU</value>
+  </data>
+  <data name="Block_2_2_Rural_Page_ofpopulationintheSU">
+    <value>% of population in the SU</value>
+  </data>
+  <data name="Block_2_2_Rural_Page_selectedSU">
+    <value>selected SU</value>
+  </data>
+  <data name="Block_2_2_Rural_Page_DoSelection">
+    <value>Do Selection</value>
+  </data>
+  <data name="Block_3_Page_OpenCamera">
+    <value>Open Camera</value>
+  </data>
+  <data name="Block_3_Page_Choosefromgallery">
+    <value>Choose from gallery</value>
+  </data>
+  <data name="Block_5_Page_Block5">
+    <value>[Block 5]</value>
+  </data>
+  <data name="Block_5_Page_SerialNumber">
+    <value>Serial Number</value>
+  </data>
+  <data name="Block_7_Page_Block7">
+    <value>[Block 7]</value>
+  </data>
+  <data name="Block_7_Page_SrlNo">
+    <value>Srl.No.</value>
+  </data>
+  <data name="Block_7_Page_HouseNumber">
+    <value>House Number</value>
+  </data>
+  <data name="Block_7_Page_HouseholdSerialNumber">
+    <value>Household Serial Number</value>
+  </data>
+  <data name="Block_7_Page_Nameoftheheadofthehousehold">
+    <value>Name of the head of the household</value>
+  </data>
+  <data name="Block_7_Page_HouseholdSize">
+    <value>Household Size</value>
+  </data>
+  <data name="Block_7_Page_Highesteducationlevelattainedamongthehouseholdmembers">
+    <value>Highest education level attained among the household members</value>
+  </data>
+  <data name="Block_7_Page_HouseholdType">
+    <value>Household Type</value>
+  </data>
+  <data name="Block_7_Page_SSSnumberforScheduleHIS2026">
+    <value>SSS number for Schedule HIS 2026</value>
+  </data>
+  <data name="Block_7_Page_SerialNumberofRow">
+    <value>Serial Number of Row</value>
+  </data>
+  <data name="Block_7_Page_Select">
+    <value>- Select -</value>
+  </data>
+  <data name="Block_7_Page_Close">
+    <value>Close</value>
+  </data>
+  <data name="Block_7_Page_lowerLimittotallistedpopulation">
+    <value>= lowerLimit &amp;&amp; total_listed_population</value>
+  </data>
+  <data name="Block_7_Selection_Page_Isthehouseusedonlyfornonresidentialpurposes">
+    <value>Is the house used only for non-residential purposes?</value>
+  </data>
+  <data name="Block_7_Selection_Page_UpdateListing">
+    <value>Update Listing</value>
+  </data>
+  <data name="Block_7_Selection_Page_GenerateHouseholds">
+    <value>Generate Households</value>
+  </data>
+  <data name="Block_7_Selection_Page_Generate">
+    <value>Generate</value>
+  </data>
+  <data name="Common_Cancel">
+    <value>Cancel</value>
+  </data>
+  <data name="Block_7_Selection_Page_Confirm">
+    <value>Confirm</value>
+  </data>
+  <data name="Block_8_Page_Block8">
+    <value>[Block 8]</value>
+  </data>
+  <data name="Block_8_Page_Schedule">
+    <value>Schedule</value>
+  </data>
+  <data name="Block_8_Page_Population">
+    <value>Population</value>
+  </data>
+  <data name="Block_8_Page_Numberofhouseholds">
+    <value>Number of households</value>
+  </data>
+  <data name="Block_8_Page_Surveyed">
+    <value>Surveyed</value>
+  </data>
+  <data name="Block_8_Page_Casualty">
+    <value>Casualty</value>
+  </data>
+  <data name="Block_8_Page_col5col8">
+    <value>[col. 5 - col. 8]</value>
+  </data>
+  <data name="Block_8_Page_OriginallySelected">
+    <value>Originally Selected</value>
+  </data>
+  <data name="Block_8_Page_Substituted">
+    <value>Substituted</value>
+  </data>
+  <data name="Block_8_Page_Total">
+    <value>Total</value>
+  </data>
+  <data name="Block_8_Page_col6col7">
+    <value>[col. 6 + col. 7]</value>
+  </data>
+  <data name="Block_9_10_Page_Block9">
+    <value>[Block 9]</value>
+  </data>
+  <data name="Block_9_10_Page_Block10">
+    <value>[Block 10]</value>
+  </data>
+</root>
